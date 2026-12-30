@@ -136,6 +136,9 @@ Workshop がない場合は DLL をビルドできますが、ヘルプターゲ
 各ページから言語選択画面に戻れます。ヘルプのソースは対応する man ページを
 基にした [docs/windows/](docs/windows/) です。API リファレンスを変更する際は
 両方を更新してください。
+Windows ドキュメントは [GitHub Pages](https://fangface-hub.github.io/CppDatasetUtil/)
+でも公開しています。**Publish Windows documentation** ワークフローは
+リリース公開時に実行され、ブランチやタグを選択して手動実行することもできます。
 
 ## データ駆動テスト
 
