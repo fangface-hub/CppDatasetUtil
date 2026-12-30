@@ -139,6 +139,10 @@ If the compiler is installed elsewhere, configure CMake with
 can still be built, but the help target is not available. The help sources
 are in [docs/windows/](docs/windows/), based on the corresponding man pages.
 Keep both sets of documentation in sync when changing the API reference.
+The Windows documentation is also published on
+[GitHub Pages](https://fangface-hub.github.io/CppDatasetUtil/). The
+**Publish Windows documentation** workflow runs when a release is published
+or manually for a selected branch or tag.
 
 ## Data-driven testing
 
